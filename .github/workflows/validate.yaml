@@ -1,20 +1,9 @@
 name: "Validate"
 
-on:
-  push:
-    branches:
-      - "main"
-      - "feat**"
-      - "fix**"
-    tags-ignore:
-      - "**"
-  pull_request:
-  schedule:
-    - cron: "0 0 * * *"
-
+on: push
 jobs:
   validate-hacs:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: "HACS"
     steps:
       - name: "Checkout the repository"
